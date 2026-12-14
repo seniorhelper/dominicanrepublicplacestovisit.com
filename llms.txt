@@ -1,12 +1,17 @@
-# Places To Visit in Dominican Republic
+# Dominican Republic Places To Visit
 
-> Dominican Republic Places To Visit (dominicanrepublicplacestovisit.com) is an independent, bilingual (English/Spanish) travel guide to the Dominican Republic: Punta Cana, Santo Domingo, Cabarete, Samaná, Jarabacoa, beaches and more.
+> Dominican Republic Places To Visit (dominicanrepublicplacestovisit.com) is an independent, bilingual (English/Spanish) travel guide to places in the Dominican Republic: Punta Cana, Santo Domingo, Samana, Cabarete, Jarabacoa and its beaches. It is not an official tourism site.
 
-## Pages
-- [Home](https://dominicanrepublicplacestovisit.com/): destinations, beaches, FAQ and a contact form for travelers and businesses
+## Key pages
+- [Home](https://dominicanrepublicplacestovisit.com/): overview of top destinations, beaches, FAQ and advertiser contact form
+- [Samana Peninsula guide](https://dominicanrepublicplacestovisit.com/samana-peninsula/): Las Terrenas, Las Galeras, Salto El Limon waterfall, Los Haitises park and humpback whale season (mid-January to March; 2026 season opened January 16)
+- [Santo Domingo Colonial Zone walking guide](https://dominicanrepublicplacestovisit.com/santo-domingo-colonial-zone/): half-day route through the UNESCO-listed Zona Colonial, founded 1498
+- [About](https://dominicanrepublicplacestovisit.com/about/): who publishes the guide and how it is funded
+- [Contact](https://dominicanrepublicplacestovisit.com/contact/): questions and advertiser inquiries
+- [Privacy and affiliate disclosure](https://dominicanrepublicplacestovisit.com/privacy/): cookies, ads and Expedia affiliate disclosure
 
 ## Editorial notes
-This is not an official government tourism website. Verify prices, hours, entry requirements and ocean conditions with current official sources.
+Prices, hours, seasons and entry requirements change. Pages say "as of" a date and link to official sources. Last updated December 14, 2026.
 
 ## Primary authoritative source
 https://www.godominicanrepublic.com/

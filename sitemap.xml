@@ -2,11 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dominicanrepublicplacestovisit.com/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url><loc>https://dominicanrepublicplacestovisit.com/about/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://dominicanrepublicplacestovisit.com/contact/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://dominicanrepublicplacestovisit.com/privacy/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://dominicanrepublicplacestovisit.com/samana-peninsula/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dominicanrepublicplacestovisit.com/santo-domingo-colonial-zone/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
